@@ -1,0 +1,30 @@
+# Fichiers CSV volumineux (données brutes)
+data_brute/*.csv
+data_clean/*.csv
+
+# Fichiers Power BI temporaires
+powerbi/*.tmp
+*.pbix.tmp
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs PostgreSQL (si tu en as)
+*.log
+
+# Environnements virtuels Python (au cas où)
+venv/
+env/
+.env
+
+# Fichiers IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Fichiers de sauvegarde
+*~
+*.bak
